@@ -1,0 +1,82 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* make page full-height, center app and disable scrolling */
+html, body, #root {
+    height: 100%;
+    margin: 0;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    overflow: hidden; /* prevent page scrolling */
+}
+button{
+    background-color: #e80606;
+    color: #fff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    cursor: pointer;
+   
+}
+.container{
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+    height: 72px;
+   
+}
+nav ul{
+    display: flex;
+    gap: 24px;
+    list-style: none ;
+    
+}
+
+.list li:hover{
+         
+  color: gray;
+    }
+.hero{
+    display: flex;
+    align-items: center;
+    gap: 64px;
+    
+}
+.hero-content h1{
+    font-size: 108px;
+    font-weight: 800;
+    line-height: 102px;
+    margin-bottom: 16px;
+}
+.hero-content p{
+   
+    font-weight: 600;
+    color: gray ;
+}
+ .hero-btn{
+    display: flex;
+    gap: 16px;
+}
+.secbtn{
+    background-color: transparent;
+    color: gray;
+    border: 1px solid gray;
+}
+
+.shopping p{
+    font-size: 14px;
+    margin-bottom: 8px;
+    
+}
